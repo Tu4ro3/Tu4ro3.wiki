@@ -1,10 +1,8 @@
 # Kaikki sulkeet(brackets)
 
-| Englanti | Suomi | Käyttötarkoitus |
+| Englanti | Suomi | Symboli ja näppäinkomennot |
 |---|---|---|
-Curly brackets | Kaarisulkeet | Kaarisulkeita käytetään osoittamassa lisähuomautusta `()`
-Brackets | Hakasulkeet | Hakasulkeita käytetään kaarisulkeiden asemesta erikoistapauksissa `[]`
-Braces | Aaltosulkeet | Aaltosulkeita käytetään lähinnä matematiikassa `{}`
-Chevrons | Kulmasulkeet | Kulmasulkeita käytetään matemaattisissa erikoismerkinnöissä `‹›`
-Less than and greater than signs | Pienempi kuin- ja suurempi kuin -merkit | Pienemmyys- ja suuremmuusmerkkejä käytetään mm. matemaattisissa merkinnöissä `<>`
-
+Curly brackets | Kaarisulkeet | `()` `VAIHTO` + `8` ja `VAIHTO` + `9`
+Brackets | Hakasulkeet | `[] ` `ALT GR` + `8` ja `ALT GR` + `9`
+Braces | Aaltosulkeet | `{}``ALT GR` + `7` ja `ALT GR` + `0` 
+Kulmasluku | Angle bracket | `<` ja `VAIHTO` + `<`
