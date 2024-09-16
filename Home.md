@@ -18,3 +18,6 @@ Upper mark | Hattu | `^` merkki
 Back tick | Accent grav `| Markdown: koodin alku ja loppu
 Tick | Accent equ | ´
 Slash | Kauttaviiva | Kenoviiva | `/`
+### Harjoitus1
+Selvitä, minkä nimisiä ovat erilaiset sulkeet (baracket) ja tee niistä tauluko 
+
