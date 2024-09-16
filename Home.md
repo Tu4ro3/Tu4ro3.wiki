@@ -21,3 +21,7 @@ Slash | Kauttaviiva | Kenoviiva | `/`
 ### Harjoitus1
 Selvitä, minkä nimisiä ovat erilaiset sulkeet (baracket) ja tee niistä tauluko 
 
+##Ala- ja yläindeksit 
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (superscript) saadaan aikaiseksi `<sup>indeksi </sup>`avulla. Alaindeksi taas tehdään `<sup>indeksi </sup> merkinnällä.
+
+Esimerkiksi neliömetri om m<sup>2</sup> tai veden kemiallinen kaava H<sup>2</sup>O
